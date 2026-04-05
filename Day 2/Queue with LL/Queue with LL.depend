@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1765631339 source:d:\iti\2nd month\data structures\day 2\queue with ll\main.cpp
+	<iostream>
+	<cstring>
+	"LinkedList.cpp"
+
+1765630931 d:\iti\2nd month\data structures\day 2\queue with ll\linkedlist.cpp
+	<iostream>
+	<cstring>
+

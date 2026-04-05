@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1761568120 source:d:\iti\oop course\second week\3rd day\menu with stack\main.cpp
+	<iostream>
+	<cstdlib>
+	<windows.h>
+	<conio.h>
+
+1764850680 source:d:\iti\2nd month\data structures\day 1\menu with ll\main.cpp
+	<iostream>
+	<cstdlib>
+	<windows.h>
+	<conio.h>
+	"LinkedList.cpp"
+
+1764851116 d:\iti\2nd month\data structures\day 1\menu with ll\linkedlist.cpp
+	<iostream>
+	<cstring>
+
